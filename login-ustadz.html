@@ -1,0 +1,163 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Ustadz</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;600;800&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        body {
+            background-image: url(./foto/yang\ satu.png);
+            background-repeat: no-repeat;
+            object-fit: cover;
+            background-size: cover;
+            height: 100%;
+            margin: 0;
+            font-family: "Montserrat", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+        }
+
+        .form {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .login-form {
+            display: flex;
+            margin-top: 100px;
+            flex-direction: column;
+            gap: 20px;
+            width: 400px;
+
+        }
+
+        .bang {
+            padding: 10px;
+            border-radius: 10px;
+            border: none;
+            background-color: rgba(55, 52, 52, 0.105);
+        }
+
+        .submit-button {
+            padding: 10px;
+            background-color: #ffc6c7;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .logo img {
+            width: 40px;
+            height: 40px;
+        }
+
+        .container h1 {
+            font-size: 50px;
+        }
+
+        .container h1 span {
+            margin-left: 20px;
+            font-size: 60px;
+        }
+
+        .button {
+            text-decoration: none;
+            background-color: #3da9fc;
+            padding: 20px;
+            text-align: center;
+            color: black;
+            border-radius: 20px;
+        }
+
+        .button:hover {
+            background-color: #8bd3dd;
+            transition: 1s;
+            scale: 1.1;
+            color: white;
+
+        }
+
+        .alert {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            border-radius: 20px;
+            margin: 20px;
+            text-align: center;
+            color: white;
+            cursor: pointer;
+
+        }
+
+        .alert:hover {
+            color: black;
+            transition: 1s;
+        }
+
+        .alert p {
+            background-color: #232946dc;
+            padding: 20px 40px;
+            border-radius: 10px;
+            backdrop-filter: blur(4px); 
+          transition: transform 0.3s ;  
+        }
+        .container .alert {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .alert p:hover {
+            transform: scale(1.1);
+            transition: 1s;
+             background-color: rgba(255, 255, 255, 0.3);
+             backdrop-filter: blur(4px); 
+        }
+        
+    </style>
+</head>
+
+<body>
+    <div class="logo">
+        <img src="./foto/cropped-Ikon-warna-removebg-preview.png" alt="">
+        <span>Mahad PPQITA ALMAHIR</span>
+    </div>
+    <div class="container">
+        <h1>Login </h1>
+        <h1><span>Ustadz</span></h1>
+        <div class="form">
+            <form class="login-form">
+                <input class="bang" type="text" name="nama" placeholder="Nama Lengkap Ustadz" required>
+                <input class="bang" type="password" name="no" placeholder="Nomor Ustadz / Pembimbing" required>
+                <a href="dashboard-ustadz.html" class="button">Masuk</a>
+            </form>
+        </div>
+
+        <div class="alert">
+            <p>*Setiap ustadz bertanggung jawab dengan mengisi laporan
+                harian atau laporan mingguan <br>atau tahunan,setiap santri dengan benar.
+                agar orang tua bisa berfokus pada <br> target anak nya.
+                (Setiap halawah ada 10 Santri)</p>
+        </div>
+    </div>
+
+
+</body>
+
+</html>

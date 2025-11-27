@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ubah Total Hafalan Santri</title>
+    <style>
+        body {
+            background-color: #faeee7;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .logo img {
+            width: 40px;
+            height: 40px;
+        }
+
+        .formulir {
+            margin-top: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            align-items: center;
+        }
+
+        .form-box {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            width: 100%;
+            max-width: 400px;
+            background: #ffffffaa;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        label {
+            font-size: 16px;
+            font-weight: bold;
+        }
+
+        input {
+            padding: 12px;
+            border-radius: 8px;
+            border: none;
+            background-color: #dcdcdc80;
+            font-size: 16px;
+        }
+
+        .button-row {
+            margin-top: 20px;
+            display: flex;
+            justify-content: space-between;
+            width: 100%;
+            max-width: 400px;
+            gap: 10px;
+        }
+
+        .btn {
+            text-decoration: none;
+            color: white;
+            background-color: #3da9fc;
+            padding: 12px 18px;
+            border-radius: 10px;
+            font-weight: bold;
+            text-align: center;
+            width: 48%;
+            display: inline-block;
+        }
+
+        .btn:hover {
+            background-color: #8c7851;
+            transition: 0.5s;
+            transform: scale(1.05);
+            color: white;
+        }
+
+        @media (max-width: 480px) {
+            .button-row {
+                flex-direction: column;
+                gap: 10px;
+            }
+            .btn {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="logo">
+        <img src="./foto/cropped-Ikon-warna-removebg-preview.png" alt="">
+        <span>Mahad PPQITA ALMAHIR</span>
+    </div>
+
+    <div class="formulir">
+        <form action="/submit-form" method="post">
+
+            <div class="form-box">
+                <label for="totalHafalan">Ubah Total Hafalan</label>
+                <input type="text" id="totalHafalan" placeholder="Isikan Total Hafalan" name="total_hafalan" required />
+            </div>
+
+            <div class="button-row">
+                <a href="progress-ustdz.html" class="btn">Kembali</a>
+                <a href="sukses.html" class="btn">Submit</a>
+            </div>
+
+        </form>
+    </div>
+
+</body>
+</html>

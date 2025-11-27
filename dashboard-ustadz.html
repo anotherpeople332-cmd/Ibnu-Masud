@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Santri - Editable</title>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Nunito', sans-serif;
+            background-image: url("./foto/masudbelakang.png");
+            background-repeat: no-repeat;
+            background-size: cover;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .logo img {
+            width: 40px;
+            height: 40px;
+        }
+
+        .info-santri, .progress, .target-box, .notif-box {
+            background-color: rgba(255,255,255,0.9);
+            border-radius: 12px;
+            padding: 15px 20px;
+            margin-bottom: 20px;
+            max-width: 800px;
+        }
+
+        .info-kiri {
+            display: flex;
+            gap: 15px;
+            align-items: center;
+        }
+
+        .info-kiri img {
+            width: 100px;
+            height: 100px;
+            border-radius: 10px;
+            object-fit: cover;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+        }
+
+        h1, h2, h3 {
+            margin: 0 0 10px 0;
+        }
+
+        .progress-box {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .progress-item {
+            background-color: #b8c1ec;
+            color: white;
+            padding: 15px;
+            border-radius: 10px;
+            flex: 1 1 200px;
+        }
+
+        .progress-item input {
+            width: 100%;
+            margin-top: 5px;
+        }
+
+        .save-btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #3da9fc;
+            color: white;
+            border-radius: 8px;
+            text-decoration: none;
+            margin-top: 10px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .save-btn:hover {
+            background-color: #8c7851;
+            transform: scale(1.05);
+        }
+
+        @media (max-width: 600px) {
+            .info-kiri {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            .progress-box {
+                flex-direction: column;
+            }
+        }
+
+    </style>
+</head>
+<body>
+    <div class="logo">
+        <img src="./foto/download-removebg-preview (2).png" alt="">
+        <span>Mahad PPQITA ALMAHIR</span>
+    </div>
+
+    <!-- Informasi Santri -->
+    <div class="info-santri">
+        <h2>Informasi Santri</h2>
+        <div class="info-kiri">
+            <img src="./foto/ukasyah.jpg" alt="FOTO UKASYAH">
+            <div>
+                <label>Nama Lengkap:</label>
+                <input type="text" value="Ananda Ukasyah Ibnu Rahmat">
+                <label>Alamat:</label>
+                <input type="text" value="Godean, Sleman, Daerah Istimewa Yogyakarta">
+                <label>Kelas:</label>
+                <input type="text" value="10">
+                <label>Status:</label>
+                <input type="text" value="Santri">
+            </div>
+        </div>
+    </div>
+
+    <!-- Progress Hafalan -->
+    <div class="progress">
+        <h2>Progress Hafalan</h2>
+        <div class="progress-box">
+            <div class="progress-item">
+                <h3>Total Hafalan</h3>
+                <input type="text" value="13 Juz">
+            </div>
+            <div class="progress-item">
+                <h3>Total Juz Lulus UKJ</h3>
+                <input type="text" value="10 Juz">
+            </div>
+            <div class="progress-item">
+                <h3>Juz yang sedang dihafal</h3>
+                <input type="text" value="Juz 8 + 13 Hal">
+            </div>
+        </div>
+        <a href="#" class="save-btn">Simpan Progress</a>
+    </div>
+
+    <!-- Target Hafalan -->
+    <div class="target-box">
+        <h2>Target Hafalan</h2>
+        <textarea rows="4">Target Hafalan adalah 30 juz selama 3 tahun:
+Tahun 1: Tahsin + 8 juz
+Tahun 2: 12 Juz
+Tahun 3: 10 Juz + itqan</textarea>
+        <a href="#" class="save-btn">Simpan Target</a>
+    </div>
+
+    <!-- Notifikasi / Link -->
+    <div class="notif-box">
+        <h2>Notifikasi</h2>
+        <a href="nontification-ustadz.html">
+            <img src="./foto/nontification.png" alt="Deskripsi gambar" style="width:100%; max-width:600px; border-radius:10px;">
+        </a>
+    </div>
+
+</body>
+</html>

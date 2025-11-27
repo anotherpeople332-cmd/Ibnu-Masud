@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <style>
+        body {
+            background-image: url("./foto/Screenshot 2025-11-26 072427.png");
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+
+        span {
+            color: black;
+            padding: 10px 20px;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+            font-size: 24px;
+        }
+
+        .container {
+            margin-left: 30px;
+            margin-bottom: 3rem;
+        }
+
+        .article {
+            margin-left: 30px;
+            margin-bottom: 3rem;
+        }
+
+        .button {
+            margin-left: 30px;
+        }
+
+        .button a {
+            background-color: #8c7851;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            cursor: pointer;
+            border-radius: 7px;
+        }
+
+        .button a:hover {
+            background-color: white;
+            color: black;
+            transition: 1s;
+            scale: 1.2;
+        }
+
+        .article h1 {
+            font-size: 4rem;
+            margin-bottom: 1px;
+        }
+
+        .article p {
+            color: black;
+            font-size: 1.5rem;
+        }
+
+        .image img {
+            width: 380px;
+            filter: blur(2px);
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .logo img {
+            width: 40px;
+            height: 40px;
+        }
+
+        /* ============= RESPONSIVE HP (max-width: 600px) ============= */
+        @media (max-width: 600px) {
+            body {
+                background-size: cover;
+                background-position: center;
+            }
+
+            .logo {
+                flex-direction: row;
+                justify-content: center;
+                margin-left: 0;
+                text-align: center;
+            }
+
+            .logo img {
+                width: 30px;
+                height: 30px;
+            }
+
+            .logo span {
+                font-size: 18px;
+            }
+
+            .container {
+                margin-left: 10px;
+                margin-right: 10px;
+            }
+
+            .article h1 {
+                font-size: 2rem;
+                text-align: center;
+            }
+
+            .article p {
+                font-size: 1rem;
+                text-align: center;
+            }
+
+            .button {
+                margin-left: 0;
+                text-align: center;
+            }
+
+            .button a {
+                display: block;
+                margin: 10px auto;
+                width: 80%;
+                font-size: 1rem;
+                padding: 12px;
+            }
+
+            .image img {
+                width: 100%;
+                filter: blur(1px);
+            }
+        }
+
+        /* ============= RESPONSIVE TABLET (600px – 900px) ============= */
+        @media (min-width: 600px) and (max-width: 900px) {
+            .logo {
+                margin-left: 20px;
+            }
+
+            .logo img {
+                width: 35px;
+                height: 35px;
+            }
+
+            .logo span {
+                font-size: 20px;
+            }
+
+            .container {
+                margin-left: 20px;
+                margin-right: 20px;
+            }
+
+            .article h1 {
+                font-size: 3rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="logo">
+        <img src="./foto/cropped-Ikon-warna-removebg-preview.png" alt="">
+        <span>Mahad PPQITA ALMAHIR</span>
+    </div>
+    <div class="container">
+        <div class="article">
+            <h1>Silahkan Klik Sesuai <br> Kategori</h1>
+            <p>PPQITA Tahfizhul Quran Sahabat Qur’an Ibnu Mas’ud adalah sebuah Madrasah yang <br> berlokasi di Tebon
+                XIII,
+                Sidoluhur, Godean, Sleman, Yogyakarta. <br> Sekolah ini berada di bawah naungan Yayasan Sahabat Qur’an
+                <br>dan dikenal sebagai lembaga pendidikan yang berfokus pada pembelajaran dan hafalan Al-Qur’an.
+            </p>
+        </div>
+        <div class="button">
+            <a href="login-walisantri.html" class="btn">Wali Santri</a>
+            <a href="login-ustadz.html" class="btn">Ustadz</a>
+            <a href="login-santri.html" class="btn">Santri</a>
+        </div>
+    </div>
+</body>
+
+</html>

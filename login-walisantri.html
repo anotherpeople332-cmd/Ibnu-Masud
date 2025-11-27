@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Wali Santri</title>
+    <style>
+        body {
+            background-image: url("./foto/Screenshot 2025-11-26 072427.png");
+            background-repeat: no-repeat;
+            background-size: cover;
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 20px;
+        }
+
+        .logo img {
+            width: 40px;
+            height: 40px;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 40px;
+            margin-top: 50px;
+            color: #333;
+        }
+
+        .isi {
+            display: flex;
+            justify-content: center;
+            margin-top: 50px;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            background-color: rgba(255,255,255,0.8);
+            padding: 30px;
+            border-radius: 15px;
+            min-width: 300px;
+        }
+
+        select, input {
+            padding: 12px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+            font-size: 16px;
+            width: 100%;
+        }
+
+        button {
+            padding: 12px;
+            border-radius: 10px;
+            border: none;
+            background-color: bisque;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background-color: #8c7851;
+            color: white;
+            transform: scale(1.05);
+        }
+
+        @media (max-width: 480px) {
+            .isi {
+                margin-top: 30px;
+            }
+            h1 {
+                font-size: 28px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="logo">
+        <img src="./foto/cropped-Ikon-warna-removebg-preview.png" alt="">
+        <span>Mahad PPQITA ALMAHIR</span>
+    </div>
+
+    <h1>Login <br> Wali Santri</h1>
+
+    <div class="isi">
+        <form action="dashboard-people.html" method="get">
+            <select id="kelas" name="kelas" required>
+                <option value="" selected disabled>Pilih Kelas Ananda</option>
+                <option value="10">Kelas 10</option>
+                <option value="11">Kelas 11</option>
+                <option value="12">Kelas 12</option>
+            </select>
+
+            <select id="absen" name="absen" required>
+                <option value="" selected disabled>Pilih No Absen Ananda</option>
+                <option value="1">Absen 1</option>
+                <option value="2">Absen 2</option>
+                <option value="3">Absen 3</option>
+                <option value="4">Absen 4</option>
+                <option value="5">Absen 5</option>
+                <option value="6">Absen 6</option>
+                <option value="7">Absen 7</option>
+                <option value="8">Absen 8</option>
+                <option value="9">Absen 9</option>
+                <option value="10">Absen 10</option>
+                <option value="11">Absen 11</option>
+                <option value="12">Absen 12</option>
+            </select>
+
+            <input class="bang" type="text" name="halaqah" placeholder="No. Halaqah" required>
+            <button type="submit">Masuk</button>
+        </form>
+    </div>
+
+</body>
+</html>

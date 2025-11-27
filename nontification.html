@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Notification - Mahad PPQITA ALMAHIR</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+    body {
+        font-family: 'Poppins', sans-serif;
+        background-color: #faeee7;
+        margin: 0;
+        padding: 20px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        min-height: 100vh;
+        color: #333;
+    }
+
+    .logo {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 30px;
+        cursor: pointer;
+        transition: transform 0.3s;
+    }
+
+    .logo img {
+        width: 50px;
+        height: 50px;
+    }
+
+    .logo:hover {
+        transform: scale(1.1);
+    }
+
+    h1 {
+        color: #2c5e77;
+        font-size: 2.5rem;
+        text-align: center;
+        margin-bottom: 30px;
+        font-weight: 700;
+    }
+
+    .foto {
+        position: relative;
+        margin-bottom: 30px;
+        border-radius: 15px;
+        overflow: hidden;
+        cursor: pointer;
+    }
+
+    .foto img {
+        width: 100%;
+        max-width: 600px;
+        height: 300px;
+        object-fit: cover;
+        display: block;
+        border-radius: 15px;
+        transition: transform 0.3s, filter 0.5s;
+    }
+
+    .foto:hover img {
+        transform: scale(1.05);
+        filter: grayscale(100%) blur(1px);
+    }
+
+    .notifications {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        width: 100%;
+        max-width: 600px;
+    }
+
+    .notif {
+        background-color: #90b4ce;
+        color: white;
+        padding: 20px;
+        border-radius: 15px;
+        font-size: 1.1rem;
+        text-align: center;
+        cursor: pointer;
+        transform: translateY(-50px);
+        opacity: 0;
+        animation: slideDown 0.5s forwards;
+        font-weight: 600;
+    }
+
+    .notif:nth-child(1) { animation-delay: 0.2s; }
+    .notif:nth-child(2) { animation-delay: 0.5s; }
+    .notif:nth-child(3) { animation-delay: 0.8s; }
+
+    @keyframes slideDown {
+        to {
+            transform: translateY(0);
+            opacity: 1;
+        }
+    }
+
+    .notif p {
+        margin-top: 10px;
+        font-weight: 400;
+        font-size: 0.95rem;
+    }
+
+    .btn-border-reveal {
+        display: inline-block;
+        position: relative;
+        background-color: transparent;
+        color: #9b59b6;
+        border: 2px solid #9b59b6;
+        padding: 10px 20px;
+        font-weight: 600;
+        border-radius: 10px;
+        cursor: pointer;
+        text-decoration: none;
+        margin-top: 10px;
+        overflow: hidden;
+        transition: color 0.3s ease;
+        font-family: 'Poppins', sans-serif;
+    }
+
+    .btn-border-reveal::after {
+        content: "";
+        position: absolute;
+        width: 0;
+        height: 100%;
+        top: 0;
+        left: 0;
+        background-color: #9b59b6;
+        z-index: -1;
+        transition: width 0.3s ease;
+    }
+
+    .btn-border-reveal:hover::after {
+        width: 100%;
+    }
+
+    .btn-border-reveal:hover {
+        color: white;
+    }
+
+    @media (max-width: 600px) {
+        .foto img { height: 200px; }
+        h1 { font-size: 2rem; }
+        .notif { font-size: 1rem; padding: 15px; }
+        .btn-border-reveal { font-size: 0.9rem; padding: 8px 16px; }
+    }
+</style>
+</head>
+<body>
+
+<div class="logo">
+    <img src="./foto/cropped-Ikon-warna-removebg-preview.png" alt="Logo Mahad">
+    <span>Mahad PPQITA ALMAHIR</span>
+</div>
+
+<h1>Notifications</h1>
+
+<div class="foto">
+    <a href="https://saquibnumasud.com/">
+        <img src="./foto/foto-masud.png" alt="Foto Masud">
+    </a>
+</div>
+
+<div class="notifications">
+    <div class="notif">
+        🔔 Ananda Telah Memenangkan Juara 2 Tingkat Kabupaten 🔔
+        <p>Alhamdulillah..</p>
+        <a href="#" class="btn-border-reveal">Lihat Detail</a>
+    </div>
+    <div class="notif">
+        🏆 Ananda Telah Menyelesaikan Hafalan Juz 8 🔥
+        <p>Selamat atas pencapaianmu!</p>
+        <a href="#" class="btn-border-reveal">Lihat Detail</a>
+    </div>
+    <div class="notif">
+        🎖️ Ananda Mendapat Piagam Penghargaan MTQ Nasional
+        <p>Semoga menjadi motivasi belajar!</p>
+        <a href="#" class="btn-border-reveal">Lihat Detail</a>
+    </div>
+</div>
+
+</body>
+</html>

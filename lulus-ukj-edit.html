@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ubah LULUS UKJ Santri</title>
+    <style>
+        body {
+            background-color: #faeee7;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .logo img {
+            width: 40px;
+            height: 40px;
+        }
+
+        .formulir {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            max-width: 400px;
+            margin: 0 auto;
+            background-color: rgba(255,255,255,0.9);
+            padding: 20px;
+            border-radius: 12px;
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        input {
+            padding: 12px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+            font-size: 16px;
+            width: 100%;
+        }
+
+        .button-group {
+            display: flex;
+            justify-content: space-between;
+            gap: 10px;
+            margin-top: 10px;
+        }
+
+        .button-group a {
+            text-decoration: none;
+            color: white;
+            background-color: #3da9fc;
+            padding: 12px 20px;
+            border-radius: 10px;
+            font-weight: bold;
+            text-align: center;
+            transition: 0.3s;
+            flex: 1;
+        }
+
+        .button-group a:hover {
+            background-color: #8c7851;
+            transform: scale(1.05);
+        }
+
+        @media (max-width: 480px) {
+            .button-group {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="logo">
+        <img src="./foto/cropped-Ikon-warna-removebg-preview.png" alt="">
+        <span>Mahad PPQITA ALMAHIR</span>
+    </div>
+
+    <div class="formulir">
+        <label for="ukj">Ubah Total UKJ yang LULUS</label>
+        <input type="text" id="ukj" placeholder="Isi Total UKJ" name="total_ukj" required />
+
+        <div class="button-group">
+            <a href="progress-ustdz.html">Kembali</a>
+            <a href="sukses.html" class="sukses">Submit</a>
+        </div>
+    </div>
+
+</body>
+</html>

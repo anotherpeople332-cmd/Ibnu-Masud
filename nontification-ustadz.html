@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>nontification</title>
+    <style>
+        body {
+            background-color: #faeee7;
+        }
+        .foto img{
+            width: 600px;
+            height:  300px;
+object-fit: cover;     
+border-radius: 10px;      
+        }
+        .foto {
+            position: relative;;
+            display: flex;
+            justify-content: center;
+            cursor: pointer;
+
+        }
+        .foto :hover{
+
+            transition: 1s;
+            filter: blur(1px) grayscale(100%);
+        }
+               .logo {
+                position: absolute;
+                top: 0;
+                z-index: 1;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 20px;
+            cursor: pointer;
+        }
+
+        .logo img {
+            width: 40px;
+            height: 40px;
+        }
+        .logo :hover {
+            scale: 1.1;
+            transition: 1s;
+        }
+        .container {
+            margin-top: 20px;
+            font-size: 30px;
+        }
+        .notif {
+            display: flex;
+            justify-content: center;
+        }
+        .bang{
+           padding: 20px;
+           border-radius: 10px;
+            width: 500px;
+            
+           
+        }
+        .notif .bang {
+            border: none;
+           
+        }
+    </style>
+</head>
+<body>
+    
+
+     <div class="logo">
+        <img src="./foto/cropped-Ikon-warna-removebg-preview.png" alt="">
+        <span>Mahad PPQITA ALMAHIR</span>
+    </div>
+
+    <div class="container">
+        <h1>Nontification</h1>
+    </div>
+    <div class="notif">
+         <input class="bang" type="text" name="nama" placeholder="Ada berita apa hari ini ?" required>
+    </div>
+</body>
+</html>
